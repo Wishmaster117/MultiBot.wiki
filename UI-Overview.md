@@ -2,6 +2,8 @@
 
 MultiBot is organized into a **main bar** with sub‑frames that expand on click. Many controls have a left‑click action and a right‑click to set a *default* action for systems to use automatically.
 
+<img width="855" height="716" alt="main" src="https://github.com/user-attachments/assets/1002e24a-82a0-41b3-9482-e2d0e4bfa3f4" />
+
 ## Major menus & actions
 ### Attack
 - **Attack**
