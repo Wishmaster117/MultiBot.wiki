@@ -1,6 +1,7 @@
 # Localization
 
 MultiBot includes localized strings for: 
+
 **MultiBotLanguage-deDE**
 
 **MultiBotLanguage-enGB**
