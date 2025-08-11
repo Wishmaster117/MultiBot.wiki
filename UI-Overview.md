@@ -52,7 +52,7 @@ MultiBot is organized into a **main bar** with sub‑frames that expand on click
 - **Accept All**
 
 ## Other buttons (complete list)
-This appendix lists every global button label discovered in the code (from `MultiBotInit.lua`).
+This appendix lists every global button.
 - Tanker
 - Attack
 - Ranged
