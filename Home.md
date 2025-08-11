@@ -16,4 +16,4 @@ MultiBot is a comprehensive in-game control panel for servers running **Playerbo
 - **Safety**: built‑in throttling for chat/whispers to avoid server flood
 - **Localization** included: MultiBotLanguage-deDE, MultiBotLanguage-enGB, MultiBotLanguage-enUS, MultiBotLanguage-esES, MultiBotLanguage-frFR, MultiBotLanguage-koKR, MultiBotLanguage-ruRU, MultiBotLanguage-zhCN
 
-> **Requires** a server with Playerbot enabled. MultiBot issues the same whispers/commands you would type manually, just faster and safer.
+> **Requires** a server with Playerbot enabled [text](https://github.com/liyunfan1223/mod-playerbots). MultiBot issues the same whispers/commands you would type manually, just faster and safer.
