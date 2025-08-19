@@ -4,23 +4,23 @@
 - Initial public wiki generated from source.
 - Interface `30300`; User Interface for Playerbot.
 
-## Added New Hunter Pets Commands
+## Added New Hunter Pets Commands - 2025/08/19
 
-# Tame commands (hunter only):
-* tame name
-* tame id
-* tame family
-* tame family
-* tame rename
+Tame commands (hunter only):
+- tame name
+- tame id
+- tame family
+- tame family
+- tame rename
 
-# Pet commands:
-* pet aggressive
-* pet passive
-* pet defensive
-* pet stance
-* pet attack
-* pet follow
-* pet stay
+- Pet commands:
+- pet aggressive
+- pet passive
+- pet defensive
+- pet stance
+- pet attack
+- pet follow
+- pet stay
 
 <img width="644" height="746" alt="image" src="https://github.com/user-attachments/assets/8c57290c-cf80-40a3-9b60-f2f261242d98" />
 
